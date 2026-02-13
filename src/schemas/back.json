@@ -1,0 +1,287 @@
+{
+  "id": "back",
+  "title": "Back (Thoracolumbar Spine) Conditions Disability Benefits Questionnaire",
+  "vaFormNumber": "21-0960M-14",
+  "sections": [
+    {
+      "id": "diagnosis",
+      "title": "Diagnosis",
+      "fields": [
+        {
+          "id": "diagnoses",
+          "label": "List all diagnosed thoracolumbar spine conditions",
+          "type": "textarea",
+          "mappingHints": ["lumbar", "thoracic", "degenerative disc", "DDD", "herniated", "stenosis", "spondylosis", "spondylolisthesis", "strain", "sprain", "radiculopathy", "M54", "M51", "M47", "M48"]
+        },
+        {
+          "id": "icd_codes",
+          "label": "ICD Codes for each diagnosis",
+          "type": "text",
+          "mappingHints": ["M54.5", "M51.16", "M47.816", "M48.06", "M54.16", "M54.17", "ICD-10"]
+        },
+        {
+          "id": "diagnosis_date",
+          "label": "Date of diagnosis",
+          "type": "date",
+          "mappingHints": ["diagnosed", "onset", "date of injury", "initial presentation"]
+        }
+      ]
+    },
+    {
+      "id": "range_of_motion",
+      "title": "Range of Motion",
+      "fields": [
+        {
+          "id": "forward_flexion",
+          "label": "Forward flexion (degrees) — Normal: 0-90",
+          "type": "number",
+          "unit": "degrees",
+          "normalRange": "0-90",
+          "mappingHints": ["forward flexion", "flexion", "bending forward"]
+        },
+        {
+          "id": "extension",
+          "label": "Extension (degrees) — Normal: 0-30",
+          "type": "number",
+          "unit": "degrees",
+          "normalRange": "0-30",
+          "mappingHints": ["extension", "bending backward"]
+        },
+        {
+          "id": "right_lateral_flexion",
+          "label": "Right lateral flexion (degrees) — Normal: 0-30",
+          "type": "number",
+          "unit": "degrees",
+          "normalRange": "0-30",
+          "mappingHints": ["right lateral flexion", "lateral bending right", "side bending"]
+        },
+        {
+          "id": "left_lateral_flexion",
+          "label": "Left lateral flexion (degrees) — Normal: 0-30",
+          "type": "number",
+          "unit": "degrees",
+          "normalRange": "0-30",
+          "mappingHints": ["left lateral flexion", "lateral bending left"]
+        },
+        {
+          "id": "right_rotation",
+          "label": "Right lateral rotation (degrees) — Normal: 0-30",
+          "type": "number",
+          "unit": "degrees",
+          "normalRange": "0-30",
+          "mappingHints": ["right rotation", "rotation right"]
+        },
+        {
+          "id": "left_rotation",
+          "label": "Left lateral rotation (degrees) — Normal: 0-30",
+          "type": "number",
+          "unit": "degrees",
+          "normalRange": "0-30",
+          "mappingHints": ["left rotation", "rotation left"]
+        },
+        {
+          "id": "pain_on_motion",
+          "label": "Does the Veteran have pain noted on exam?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["pain on motion", "painful motion", "pain with movement", "tenderness", "guarding"]
+        },
+        {
+          "id": "pain_location",
+          "label": "If painful motion observed, indicate location and at what degree pain begins",
+          "type": "textarea",
+          "mappingHints": ["pain begins at", "painful from", "degrees of pain", "pain noted at"]
+        },
+        {
+          "id": "repetitive_use_testing",
+          "label": "Is the Veteran able to perform repetitive-use testing with at least 3 repetitions?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["repetitive use", "repetitive motion", "3 repetitions", "DeLuca"]
+        },
+        {
+          "id": "additional_rom_loss",
+          "label": "Additional limitation of ROM after repetitive use?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["additional limitation", "decreased ROM after", "further reduction"]
+        },
+        {
+          "id": "flare_ups",
+          "label": "Does the Veteran report flare-ups of the thoracolumbar spine?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["flare-ups", "flare ups", "exacerbations", "episodes of increased pain"]
+        },
+        {
+          "id": "flare_up_description",
+          "label": "Describe flare-ups, including frequency, duration, and functional loss",
+          "type": "textarea",
+          "mappingHints": ["flare-up frequency", "flare-up duration", "additional functional loss", "worsening"]
+        }
+      ]
+    },
+    {
+      "id": "functional_loss",
+      "title": "Functional Loss / Additional Factors",
+      "fields": [
+        {
+          "id": "contributing_factors",
+          "label": "Contributing factors of disability (check all that apply)",
+          "type": "checklist",
+          "options": [
+            "Less movement than normal",
+            "More movement than normal",
+            "Weakened movement",
+            "Excess fatigability",
+            "Incoordination/impaired ability to execute skilled movements smoothly",
+            "Pain on movement",
+            "Swelling",
+            "Deformity",
+            "Atrophy of disuse",
+            "Instability of station",
+            "Disturbance of locomotion",
+            "Interference with sitting, standing and/or weight-bearing"
+          ],
+          "mappingHints": ["weakness", "fatigue", "incoordination", "pain", "swelling", "deformity", "atrophy", "instability", "locomotion", "sitting", "standing", "weight-bearing"]
+        },
+        {
+          "id": "muscle_spasm",
+          "label": "Muscle spasm or guarding of the thoracolumbar spine?",
+          "type": "radio",
+          "options": [
+            "No muscle spasm or guarding",
+            "Muscle spasm not resulting in abnormal gait or spinal contour",
+            "Muscle spasm resulting in abnormal gait or spinal contour",
+            "Guarding not resulting in abnormal gait or spinal contour",
+            "Guarding resulting in abnormal gait or spinal contour"
+          ],
+          "mappingHints": ["spasm", "guarding", "abnormal gait", "spinal contour", "antalgic gait", "muscle tightness"]
+        },
+        {
+          "id": "localized_tenderness",
+          "label": "Localized tenderness or pain to palpation",
+          "type": "textarea",
+          "mappingHints": ["tenderness", "palpation", "tender to touch", "paraspinal tenderness", "spinous process"]
+        }
+      ]
+    },
+    {
+      "id": "neurological",
+      "title": "Neurological Findings",
+      "fields": [
+        {
+          "id": "radiculopathy",
+          "label": "Does the Veteran have radiculopathy?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["radiculopathy", "radicular", "sciatica", "nerve root", "radiating pain", "shooting pain", "leg pain"]
+        },
+        {
+          "id": "radiculopathy_side_severity",
+          "label": "If yes, indicate side(s) affected and severity (mild/moderate/severe)",
+          "type": "textarea",
+          "mappingHints": ["right lower extremity", "left lower extremity", "bilateral", "mild", "moderate", "severe", "L4", "L5", "S1"]
+        },
+        {
+          "id": "nerve_roots_involved",
+          "label": "Nerve root(s) involved",
+          "type": "text",
+          "mappingHints": ["L4", "L5", "S1", "sciatic nerve", "femoral nerve"]
+        },
+        {
+          "id": "ivds",
+          "label": "Does the Veteran have Intervertebral Disc Syndrome (IVDS)?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["IVDS", "intervertebral disc", "disc disease", "herniated disc"]
+        },
+        {
+          "id": "ivds_incapacitating_episodes",
+          "label": "If IVDS, total duration of incapacitating episodes over past 12 months",
+          "type": "radio",
+          "options": [
+            "None",
+            "At least 1 week but less than 2 weeks",
+            "At least 2 weeks but less than 4 weeks",
+            "At least 4 weeks but less than 6 weeks",
+            "At least 6 weeks"
+          ],
+          "mappingHints": ["incapacitating", "bed rest", "prescribed bed rest", "episodes"]
+        }
+      ]
+    },
+    {
+      "id": "imaging",
+      "title": "Imaging Studies",
+      "fields": [
+        {
+          "id": "imaging_performed",
+          "label": "Were imaging studies performed?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["X-ray", "MRI", "CT scan", "imaging", "radiograph"]
+        },
+        {
+          "id": "imaging_findings",
+          "label": "Imaging findings",
+          "type": "textarea",
+          "mappingHints": ["disc bulge", "herniation", "stenosis", "degenerative changes", "osteophytes", "arthritis", "fracture", "spondylosis"]
+        },
+        {
+          "id": "arthritis_documented",
+          "label": "Is arthritis documented by imaging?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["arthritis", "degenerative joint", "DJD", "osteoarthritis"]
+        }
+      ]
+    },
+    {
+      "id": "functional_impact",
+      "title": "Functional Impact",
+      "fields": [
+        {
+          "id": "impact_on_work",
+          "label": "Does the thoracolumbar spine condition impact the Veteran's ability to work?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["unable to work", "occupational", "employment", "work limitations", "light duty"]
+        },
+        {
+          "id": "work_impact_description",
+          "label": "Describe the functional impact on work",
+          "type": "textarea",
+          "mappingHints": ["cannot lift", "sitting limitations", "standing limitations", "bending", "sedentary", "physical labor"]
+        }
+      ]
+    },
+    {
+      "id": "physician_info",
+      "title": "Physician Information",
+      "fields": [
+        {
+          "id": "examiner_name",
+          "label": "Examiner Name",
+          "type": "text",
+          "requiresPhysicianReview": true,
+          "mappingHints": []
+        },
+        {
+          "id": "exam_date",
+          "label": "Examination Date",
+          "type": "date",
+          "requiresPhysicianReview": true,
+          "mappingHints": []
+        },
+        {
+          "id": "examiner_signature",
+          "label": "Examiner Signature",
+          "type": "signature",
+          "requiresPhysicianReview": true,
+          "mappingHints": []
+        }
+      ]
+    }
+  ]
+}

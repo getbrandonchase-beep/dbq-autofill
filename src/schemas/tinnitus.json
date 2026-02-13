@@ -1,0 +1,220 @@
+{
+  "id": "tinnitus",
+  "title": "Ear Conditions (Including Tinnitus) Disability Benefits Questionnaire",
+  "vaFormNumber": "21-0960N-1",
+  "sections": [
+    {
+      "id": "diagnosis",
+      "title": "Diagnosis",
+      "fields": [
+        {
+          "id": "ear_conditions",
+          "label": "List all ear and/or peripheral vestibular conditions",
+          "type": "textarea",
+          "mappingHints": ["tinnitus", "hearing loss", "sensorineural", "H93.1", "H90", "H91", "Meniere's", "vestibular", "ear condition"]
+        },
+        {
+          "id": "icd_codes",
+          "label": "ICD Codes",
+          "type": "text",
+          "mappingHints": ["H93.1", "H90.3", "H90.5", "H91.9", "ICD-10"]
+        },
+        {
+          "id": "diagnosis_date",
+          "label": "Date of diagnosis",
+          "type": "date",
+          "mappingHints": ["diagnosed", "onset", "first noted"]
+        }
+      ]
+    },
+    {
+      "id": "tinnitus_details",
+      "title": "Tinnitus",
+      "fields": [
+        {
+          "id": "has_tinnitus",
+          "label": "Does the Veteran have tinnitus?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["tinnitus", "ringing", "buzzing", "hissing", "ear noise", "H93.1"]
+        },
+        {
+          "id": "tinnitus_recurrent",
+          "label": "Is the tinnitus recurrent?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["recurrent", "constant", "intermittent", "persistent", "chronic"]
+        },
+        {
+          "id": "tinnitus_onset",
+          "label": "Date of onset of tinnitus",
+          "type": "date",
+          "mappingHints": ["onset", "began", "started", "first noticed", "since service"]
+        },
+        {
+          "id": "tinnitus_etiology",
+          "label": "Is at least as likely as not (50% or greater probability) caused by or a result of military noise exposure?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["noise exposure", "military", "service-connected", "etiology", "caused by", "artillery", "gunfire", "engine noise", "flight line"]
+        },
+        {
+          "id": "tinnitus_etiology_rationale",
+          "label": "Provide rationale for etiology opinion",
+          "type": "textarea",
+          "mappingHints": ["military noise", "MOS", "occupational specialty", "noise history", "hearing protection", "combat", "flight deck"]
+        }
+      ]
+    },
+    {
+      "id": "hearing_loss",
+      "title": "Hearing Loss",
+      "fields": [
+        {
+          "id": "has_hearing_loss",
+          "label": "Does the Veteran have hearing loss?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["hearing loss", "hearing impairment", "sensorineural", "conductive", "mixed hearing loss"]
+        },
+        {
+          "id": "puretone_right_500",
+          "label": "Right ear puretone threshold 500 Hz (dB)",
+          "type": "number",
+          "unit": "dB",
+          "mappingHints": ["500 Hz", "right ear", "puretone"]
+        },
+        {
+          "id": "puretone_right_1000",
+          "label": "Right ear puretone threshold 1000 Hz (dB)",
+          "type": "number",
+          "unit": "dB",
+          "mappingHints": ["1000 Hz", "right ear", "puretone"]
+        },
+        {
+          "id": "puretone_right_2000",
+          "label": "Right ear puretone threshold 2000 Hz (dB)",
+          "type": "number",
+          "unit": "dB",
+          "mappingHints": ["2000 Hz", "right ear", "puretone"]
+        },
+        {
+          "id": "puretone_right_3000",
+          "label": "Right ear puretone threshold 3000 Hz (dB)",
+          "type": "number",
+          "unit": "dB",
+          "mappingHints": ["3000 Hz", "right ear", "puretone"]
+        },
+        {
+          "id": "puretone_right_4000",
+          "label": "Right ear puretone threshold 4000 Hz (dB)",
+          "type": "number",
+          "unit": "dB",
+          "mappingHints": ["4000 Hz", "right ear", "puretone"]
+        },
+        {
+          "id": "puretone_left_500",
+          "label": "Left ear puretone threshold 500 Hz (dB)",
+          "type": "number",
+          "unit": "dB",
+          "mappingHints": ["500 Hz", "left ear", "puretone"]
+        },
+        {
+          "id": "puretone_left_1000",
+          "label": "Left ear puretone threshold 1000 Hz (dB)",
+          "type": "number",
+          "unit": "dB",
+          "mappingHints": ["1000 Hz", "left ear", "puretone"]
+        },
+        {
+          "id": "puretone_left_2000",
+          "label": "Left ear puretone threshold 2000 Hz (dB)",
+          "type": "number",
+          "unit": "dB",
+          "mappingHints": ["2000 Hz", "left ear", "puretone"]
+        },
+        {
+          "id": "puretone_left_3000",
+          "label": "Left ear puretone threshold 3000 Hz (dB)",
+          "type": "number",
+          "unit": "dB",
+          "mappingHints": ["3000 Hz", "left ear", "puretone"]
+        },
+        {
+          "id": "puretone_left_4000",
+          "label": "Left ear puretone threshold 4000 Hz (dB)",
+          "type": "number",
+          "unit": "dB",
+          "mappingHints": ["4000 Hz", "left ear", "puretone"]
+        },
+        {
+          "id": "speech_recognition_right",
+          "label": "Right ear speech recognition score (Maryland CNC)",
+          "type": "number",
+          "unit": "%",
+          "mappingHints": ["speech recognition", "word recognition", "CNC", "Maryland", "right ear", "speech discrimination"]
+        },
+        {
+          "id": "speech_recognition_left",
+          "label": "Left ear speech recognition score (Maryland CNC)",
+          "type": "number",
+          "unit": "%",
+          "mappingHints": ["speech recognition", "word recognition", "CNC", "Maryland", "left ear", "speech discrimination"]
+        },
+        {
+          "id": "hearing_loss_type",
+          "label": "Type of hearing loss",
+          "type": "radio",
+          "options": ["Sensorineural", "Conductive", "Mixed"],
+          "mappingHints": ["sensorineural", "conductive", "mixed", "type of hearing loss"]
+        }
+      ]
+    },
+    {
+      "id": "functional_impact",
+      "title": "Functional Impact",
+      "fields": [
+        {
+          "id": "impact_on_work",
+          "label": "Does the hearing loss and/or tinnitus impact ordinary conditions of daily life, including ability to work?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["impact on work", "daily life", "functional impact", "occupational impact"]
+        },
+        {
+          "id": "work_impact_description",
+          "label": "Describe the functional impact",
+          "type": "textarea",
+          "mappingHints": ["difficulty hearing", "cannot hear", "conversation", "telephone", "meetings", "background noise", "concentration", "sleep disturbance from tinnitus"]
+        }
+      ]
+    },
+    {
+      "id": "physician_info",
+      "title": "Physician Information",
+      "fields": [
+        {
+          "id": "examiner_name",
+          "label": "Examiner Name",
+          "type": "text",
+          "requiresPhysicianReview": true,
+          "mappingHints": []
+        },
+        {
+          "id": "exam_date",
+          "label": "Examination Date",
+          "type": "date",
+          "requiresPhysicianReview": true,
+          "mappingHints": []
+        },
+        {
+          "id": "examiner_signature",
+          "label": "Examiner Signature",
+          "type": "signature",
+          "requiresPhysicianReview": true,
+          "mappingHints": []
+        }
+      ]
+    }
+  ]
+}

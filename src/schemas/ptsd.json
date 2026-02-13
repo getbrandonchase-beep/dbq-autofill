@@ -1,0 +1,496 @@
+{
+  "id": "ptsd",
+  "title": "Review Post Traumatic Stress Disorder (PTSD) Disability Benefits Questionnaire",
+  "vaFormNumber": "21-0781",
+  "templatePdf": "/templates/ptsd-template.pdf",
+  "sections": [
+    {
+      "id": "patient_info",
+      "title": "Patient / Veteran Information",
+      "fields": [
+        {
+          "id": "patient_name",
+          "label": "Name of Patient/Veteran",
+          "type": "text",
+          "mappingHints": ["patient name", "veteran name", "name"]
+        },
+        {
+          "id": "exam_date",
+          "label": "Date of Examination",
+          "type": "date",
+          "mappingHints": ["date of visit", "exam date", "date of examination", "evaluation date"]
+        }
+      ]
+    },
+    {
+      "id": "diagnosis",
+      "title": "Section I — Diagnosis",
+      "fields": [
+        {
+          "id": "has_diagnosis",
+          "label": "1. Does the Veteran now have or has ever been diagnosed with PTSD?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["PTSD diagnosis", "DSM-5", "post-traumatic stress disorder", "309.81", "F43.10"]
+        },
+        {
+          "id": "diagnosis_1_icd",
+          "label": "Diagnosis 1 — ICD Code",
+          "type": "text",
+          "mappingHints": ["F43.10", "F43.11", "F43.12", "309.81", "ICD-10", "ICD code"]
+        },
+        {
+          "id": "diagnosis_1_name",
+          "label": "Diagnosis 1 — Mental Disorders Diagnosis",
+          "type": "text",
+          "mappingHints": ["PTSD", "post-traumatic stress disorder", "diagnosis"]
+        },
+        {
+          "id": "diagnosis_1_comments",
+          "label": "Diagnosis 1 — Comments",
+          "type": "textarea",
+          "mappingHints": ["diagnosis comments", "additional information"]
+        },
+        {
+          "id": "diagnosis_2_name",
+          "label": "Diagnosis 2 — Mental Disorders Diagnosis",
+          "type": "text",
+          "mappingHints": ["comorbid", "major depressive", "depression", "MDD"]
+        },
+        {
+          "id": "diagnosis_2_icd",
+          "label": "Diagnosis 2 — ICD Code",
+          "type": "text",
+          "mappingHints": ["F33", "F32", "F41", "ICD-10"]
+        },
+        {
+          "id": "diagnosis_2_comments",
+          "label": "Diagnosis 2 — Comments",
+          "type": "textarea",
+          "mappingHints": ["comorbid comments"]
+        },
+        {
+          "id": "diagnosis_3_name",
+          "label": "Diagnosis 3 — Mental Disorders Diagnosis",
+          "type": "text",
+          "mappingHints": ["anxiety", "GAD", "substance", "adjustment"]
+        },
+        {
+          "id": "diagnosis_3_icd",
+          "label": "Diagnosis 3 — ICD Code",
+          "type": "text",
+          "mappingHints": ["F41.1", "ICD-10"]
+        },
+        {
+          "id": "diagnosis_3_comments",
+          "label": "Diagnosis 3 — Comments",
+          "type": "textarea",
+          "mappingHints": ["third diagnosis comments"]
+        },
+        {
+          "id": "additional_diagnoses",
+          "label": "If additional diagnoses, describe using above format",
+          "type": "textarea",
+          "mappingHints": ["additional diagnoses", "other diagnoses"]
+        },
+        {
+          "id": "medical_diagnosis",
+          "label": "Medical diagnoses relevant to understanding or management of the mental health disorder",
+          "type": "text",
+          "mappingHints": ["TBI", "traumatic brain injury", "medical diagnosis", "relevant medical"]
+        },
+        {
+          "id": "medical_diagnosis_icd",
+          "label": "Medical diagnosis — ICD Code",
+          "type": "text",
+          "mappingHints": ["TBI ICD", "medical ICD"]
+        },
+        {
+          "id": "medical_diagnosis_comments",
+          "label": "Medical diagnosis — Comments",
+          "type": "textarea",
+          "mappingHints": ["medical diagnosis comments"]
+        }
+      ]
+    },
+    {
+      "id": "differentiation",
+      "title": "Section I — Differentiation of Symptoms",
+      "fields": [
+        {
+          "id": "differentiation_possible",
+          "label": "1.3a. Is it possible to differentiate what symptoms are attributable to each diagnosis?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["differentiate", "attributable", "symptoms overlap"]
+        },
+        {
+          "id": "differentiation_no_reason",
+          "label": "If no, provide reason",
+          "type": "textarea",
+          "mappingHints": ["cannot differentiate", "overlap reason", "significant overlap"]
+        },
+        {
+          "id": "differentiation_yes_list",
+          "label": "If yes, list which symptoms are attributable to each diagnosis",
+          "type": "textarea",
+          "mappingHints": ["symptoms attributable", "attributed to"]
+        },
+        {
+          "id": "has_tbi_diagnosis",
+          "label": "1.3b. Does the Veteran have a diagnosed TBI?",
+          "type": "radio",
+          "options": ["Yes", "No", "Not applicable"],
+          "mappingHints": ["TBI", "traumatic brain injury"]
+        },
+        {
+          "id": "behavioral_change_due_to_tbi",
+          "label": "1.3c. Is the Veteran's reported behavioral change due to a TBI?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["behavioral change", "TBI behavioral"]
+        },
+        {
+          "id": "differentiate_tbi_symptoms",
+          "label": "1.3d. Is it possible to differentiate which symptoms are attributable to TBI vs mental disorder?",
+          "type": "radio",
+          "options": ["Yes", "No", "Not applicable"],
+          "mappingHints": ["differentiate TBI", "TBI vs mental"]
+        }
+      ]
+    },
+    {
+      "id": "functional_impact",
+      "title": "Section I — Occupational and Social Impairment",
+      "fields": [
+        {
+          "id": "occupational_impairment_level",
+          "label": "1.4a. Level of occupational and social impairment best summarized as",
+          "type": "radio",
+          "options": [
+            "No mental disorder diagnosis",
+            "A mental condition has been formally diagnosed, but symptoms are not severe enough to interfere with occupational and social functioning or to require continuous medication",
+            "Occupational and social impairment due to mild or transient symptoms which decrease work efficiency and ability to perform occupational tasks only during periods of significant stress, or symptoms controlled by continuous medication",
+            "Occupational and social impairment with occasional decrease in work efficiency and intermittent periods of inability to perform occupational tasks, although generally functioning satisfactorily",
+            "Occupational and social impairment with reduced reliability and productivity",
+            "Occupational and social impairment with deficiencies in most areas, such as work, school, family relations, judgment, thinking, and/or mood",
+            "Total occupational and social impairment"
+          ],
+          "mappingHints": ["GAF", "occupational", "social impairment", "work efficiency", "reliability", "productivity", "total impairment", "unemployable", "deficiencies in most areas"]
+        },
+        {
+          "id": "differentiate_impairment",
+          "label": "1.4b. Is it possible to differentiate which occupational and social impairment is attributable to each diagnosis?",
+          "type": "radio",
+          "options": ["Yes", "No", "Not applicable"],
+          "mappingHints": ["differentiate impairment"]
+        }
+      ]
+    },
+    {
+      "id": "clinical_findings",
+      "title": "Section II — Clinical Findings",
+      "fields": [
+        {
+          "id": "evidence_reviewed",
+          "label": "Was evidence reviewed?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["evidence reviewed", "records reviewed"]
+        },
+        {
+          "id": "evidence_list",
+          "label": "Please identify the evidence reviewed (e.g. service treatment records, VA treatment records)",
+          "type": "textarea",
+          "mappingHints": ["evidence reviewed", "treatment records", "service records", "VA records"]
+        },
+        {
+          "id": "social_marital_family_history",
+          "label": "2a. Relevant social/marital/family history",
+          "type": "textarea",
+          "mappingHints": ["marital", "family", "social history", "married", "children", "divorce", "spouse", "wife", "husband"]
+        },
+        {
+          "id": "occupational_educational_history",
+          "label": "2b. Relevant occupational and educational history",
+          "type": "textarea",
+          "mappingHints": ["employment", "occupation", "education", "work history", "job", "fired", "unemployed"]
+        },
+        {
+          "id": "mental_health_history",
+          "label": "2c. Relevant mental health history (including prescribed medications and treatment outcomes)",
+          "type": "textarea",
+          "mappingHints": ["mental health history", "treatment history", "medication", "sertraline", "prazosin", "SSRI", "therapy", "CPT", "counseling"]
+        },
+        {
+          "id": "legal_behavioral_history",
+          "label": "2d. Relevant legal and behavioral history",
+          "type": "textarea",
+          "mappingHints": ["legal history", "arrest", "criminal", "behavioral history", "DUI", "assault"]
+        },
+        {
+          "id": "substance_abuse_history",
+          "label": "2e. Relevant substance abuse history",
+          "type": "textarea",
+          "mappingHints": ["substance abuse", "alcohol", "drug use", "drinking", "marijuana", "opioid"]
+        },
+        {
+          "id": "other_history",
+          "label": "2f. Other (if any)",
+          "type": "textarea",
+          "mappingHints": ["other relevant history"]
+        }
+      ]
+    },
+    {
+      "id": "ptsd_criteria",
+      "title": "Section II — PTSD Diagnostic Criteria",
+      "fields": [
+        {
+          "id": "criterion_a_stressor",
+          "label": "Criterion A: Stressor — which of the following apply",
+          "type": "checklist",
+          "options": [
+            "Directly experiencing the traumatic event(s)",
+            "Witnessing, in person, the traumatic event(s) as they occurred to others",
+            "Learning that the traumatic event(s) occurred to a close family member or close friend",
+            "No Criterion A met"
+          ],
+          "mappingHints": ["traumatic event", "stressor", "combat", "witnessed", "experienced", "IED", "assault", "learning of death"]
+        },
+        {
+          "id": "criterion_b_intrusion",
+          "label": "Criterion B: Intrusion symptoms — select all that apply",
+          "type": "checklist",
+          "options": [
+            "Recurrent, involuntary, and intrusive distressing memories of the traumatic event(s)",
+            "Recurrent distressing dreams in which the content and/or affect of the dream are related to the traumatic event(s)",
+            "Dissociative reactions (e.g., flashbacks) in which the individual feels or acts as if the traumatic event(s) were recurring",
+            "Intense or prolonged psychological distress at exposure to internal or external cues that symbolize or resemble an aspect of the traumatic event(s)",
+            "Marked physiological reactions to internal or external cues that symbolize or resemble an aspect of the traumatic event(s)",
+            "No Criterion B met"
+          ],
+          "mappingHints": ["nightmares", "flashbacks", "intrusive", "dreams", "memories", "triggered", "hyperarousal", "distressing"]
+        },
+        {
+          "id": "criterion_c_avoidance",
+          "label": "Criterion C: Avoidance symptoms — select all that apply",
+          "type": "checklist",
+          "options": [
+            "Avoidance of or efforts to avoid distressing memories, thoughts, or feelings about or closely associated with the traumatic event(s)",
+            "Avoidance of or efforts to avoid external reminders (people, places, conversations, activities, objects, situations) that arouse distressing memories, thoughts, or feelings about or closely associated with the traumatic event(s)",
+            "No Criterion C met"
+          ],
+          "mappingHints": ["avoidance", "avoids", "isolat", "withdrawal", "refuses to discuss"]
+        },
+        {
+          "id": "criterion_d_cognition_mood",
+          "label": "Criterion D: Negative alterations in cognitions and mood — select all that apply",
+          "type": "checklist",
+          "options": [
+            "Inability to remember an important aspect of the traumatic event(s)",
+            "Persistent and exaggerated negative beliefs or expectations about oneself, others, or the world",
+            "Persistent, distorted cognitions about the cause or consequences of the traumatic event(s) that lead the individual to blame himself/herself or others",
+            "Persistent negative emotional state (e.g., fear, horror, anger, guilt, or shame)",
+            "Markedly diminished interest or participation in significant activities",
+            "Feelings of detachment or estrangement from others",
+            "Persistent inability to experience positive emotions (e.g., inability to experience happiness, satisfaction, or loving feelings)",
+            "No Criterion D met"
+          ],
+          "mappingHints": ["negative beliefs", "guilt", "blame", "detachment", "estrangement", "diminished interest", "amnesia", "anhedonia", "emotional numbing"]
+        },
+        {
+          "id": "criterion_e_arousal",
+          "label": "Criterion E: Alterations in arousal and reactivity — select all that apply",
+          "type": "checklist",
+          "options": [
+            "Irritable behavior and angry outbursts (with little or no provocation) typically expressed as verbal or physical aggression toward people or objects",
+            "Reckless or self-destructive behavior",
+            "Hypervigilance",
+            "Exaggerated startle response",
+            "Problems with concentration",
+            "Sleep disturbance (e.g., difficulty falling or staying asleep or restless sleep)",
+            "No Criterion E met"
+          ],
+          "mappingHints": ["irritable", "anger", "hypervigilance", "startle", "insomnia", "sleep", "concentration", "reckless", "self-destructive"]
+        },
+        {
+          "id": "criterion_f_duration",
+          "label": "Criterion F: Duration",
+          "type": "checklist",
+          "options": [
+            "Duration of the disturbance (Criteria B, C, D, and E) is more than 1 month",
+            "Veteran does not meet full criteria for PTSD"
+          ],
+          "mappingHints": ["duration", "more than one month", "chronic"]
+        },
+        {
+          "id": "criterion_g_distress",
+          "label": "Criterion G: Functional significance",
+          "type": "checklist",
+          "options": [
+            "The PTSD symptoms described above cause clinically significant distress or impairment in social, occupational, or other important areas of functioning",
+            "The PTSD symptoms described above do not cause clinically significant distress or impairment",
+            "Veteran does not meet full criteria for PTSD"
+          ],
+          "mappingHints": ["clinically significant", "distress", "impairment", "functioning"]
+        },
+        {
+          "id": "criterion_h_exclusion",
+          "label": "Criterion H: Exclusion",
+          "type": "checklist",
+          "options": [
+            "The disturbance is not attributable to the physiological effects of a substance or another medical condition",
+            "No criterion in this section met"
+          ],
+          "mappingHints": ["substance", "medical condition", "exclusion"]
+        }
+      ]
+    },
+    {
+      "id": "symptoms_list",
+      "title": "Section II — Symptoms",
+      "fields": [
+        {
+          "id": "behavioral_symptoms",
+          "label": "Check all symptoms that apply to the Veteran's diagnoses",
+          "type": "checklist",
+          "options": [
+            "Depressed mood",
+            "Anxiety",
+            "Suspiciousness",
+            "Panic attacks that occur weekly or less often",
+            "Panic attacks more than once a week",
+            "Near-continuous panic or depression affecting the ability to function independently, appropriately and effectively",
+            "Chronic sleep impairment",
+            "Mild memory loss, such as forgetting names, directions, or recent events",
+            "Impairment of short and long term memory, for example retention of only highly learned material",
+            "Memory loss for names of close relatives, own occupation, or own name",
+            "Flattened affect",
+            "Circumstantial, circumlocutory, or stereotyped speech",
+            "Speech intermittently illogical, obscure, or irrelevant",
+            "Difficulty in understanding complex commands",
+            "Impaired judgment",
+            "Impaired abstract thinking",
+            "Gross impairment in thought processes or communication",
+            "Disturbances of motivation and mood",
+            "Difficulty in establishing and maintaining effective work and social relationships",
+            "Difficulty in adapting to stressful circumstances, including work or a worklike setting",
+            "Inability to establish and maintain effective relationships",
+            "Suicidal ideation",
+            "Obsessional rituals which interfere with routine activities",
+            "Impaired impulse control, such as unprovoked irritability with periods of violence",
+            "Spatial disorientation",
+            "Persistent delusions or hallucinations",
+            "Grossly inappropriate behavior",
+            "Persistent danger of hurting self or others",
+            "Neglect of personal appearance and hygiene",
+            "Intermittent inability to perform activities of daily living, including maintenance of minimal personal hygiene",
+            "Disorientation to time or place"
+          ],
+          "mappingHints": ["depressed", "anxious", "panic", "memory", "affect", "motivation", "suicidal", "hygiene", "relationships", "impulse"]
+        }
+      ]
+    },
+    {
+      "id": "behavioral_observations",
+      "title": "Section II — Behavioral Observations & Other Findings",
+      "fields": [
+        {
+          "id": "behavioral_observations_text",
+          "label": "Behavioral observations",
+          "type": "textarea",
+          "mappingHints": ["appearance", "behavior", "speech", "mood", "affect", "thought process", "orientation", "mental status"]
+        },
+        {
+          "id": "other_symptoms_findings",
+          "label": "Are there any other symptoms attributable to PTSD and other mental disorders that are not listed above?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["other symptoms", "additional symptoms"]
+        },
+        {
+          "id": "other_symptoms_description",
+          "label": "If yes, describe",
+          "type": "textarea",
+          "mappingHints": ["other symptoms description"]
+        },
+        {
+          "id": "competency_determination",
+          "label": "Is the Veteran capable of managing his or her financial affairs?",
+          "type": "radio",
+          "options": ["Yes", "No"],
+          "mappingHints": ["competency", "financial affairs", "manage finances"]
+        },
+        {
+          "id": "remarks",
+          "label": "Remarks, including any testing results (if any)",
+          "type": "textarea",
+          "mappingHints": ["remarks", "testing results", "PCL-5", "PHQ-9", "GAD-7", "assessment results"]
+        }
+      ]
+    },
+    {
+      "id": "physician_info",
+      "title": "Section III — Examiner Information",
+      "fields": [
+        {
+          "id": "examiner_signature",
+          "label": "Examiner's Signature",
+          "type": "signature",
+          "requiresPhysicianReview": true,
+          "mappingHints": []
+        },
+        {
+          "id": "examiner_name",
+          "label": "Examiner's Printed Name and Title",
+          "type": "text",
+          "requiresPhysicianReview": true,
+          "mappingHints": []
+        },
+        {
+          "id": "examiner_specialty",
+          "label": "Examiner's area of practice/specialty",
+          "type": "text",
+          "requiresPhysicianReview": true,
+          "mappingHints": []
+        },
+        {
+          "id": "date_signed",
+          "label": "Date Signed",
+          "type": "date",
+          "requiresPhysicianReview": true,
+          "mappingHints": []
+        },
+        {
+          "id": "examiner_phone",
+          "label": "Examiner's phone/fax numbers",
+          "type": "text",
+          "requiresPhysicianReview": true,
+          "mappingHints": []
+        },
+        {
+          "id": "npi_number",
+          "label": "National Provider Identifier (NPI) Number",
+          "type": "text",
+          "requiresPhysicianReview": true,
+          "mappingHints": []
+        },
+        {
+          "id": "medical_license",
+          "label": "Medical License Number and State",
+          "type": "text",
+          "requiresPhysicianReview": true,
+          "mappingHints": []
+        },
+        {
+          "id": "examiner_address",
+          "label": "Examiner's Address",
+          "type": "text",
+          "requiresPhysicianReview": true,
+          "mappingHints": []
+        }
+      ]
+    }
+  ]
+}
