@@ -1,6 +1,5 @@
 import useStore from './lib/store';
 import Header from './components/Header';
-import ApiKeyInput from './components/ApiKeyInput';
 import FileUpload from './components/FileUpload';
 import DbqSelector from './components/DbqSelector';
 import AnalyzeButton from './components/AnalyzeButton';
@@ -8,7 +7,6 @@ import FilledFormView from './components/FilledFormView';
 
 function App() {
   const analysisStatus = useStore((s) => s.analysisStatus);
-  const apiKey = useStore((s) => s.apiKey);
   const extractedDocuments = useStore((s) => s.extractedDocuments);
   const selectedDbqType = useStore((s) => s.selectedDbqType);
 
@@ -68,13 +66,11 @@ function App() {
             </div>
 
             <div className="flex items-center justify-center gap-8 mb-4">
-              <StepIndicator step={1} label="API Key" done={!!apiKey} />
-              <StepIndicator step={2} label="Upload" done={extractedDocuments.length > 0} />
-              <StepIndicator step={3} label="Select DBQ" done={!!selectedDbqType} />
-              <StepIndicator step={4} label="Analyze" done={false} />
+              <StepIndicator step={1} label="Upload" done={extractedDocuments.length > 0} />
+              <StepIndicator step={2} label="Select DBQ" done={!!selectedDbqType} />
+              <StepIndicator step={3} label="Analyze" done={false} />
             </div>
 
-            <ApiKeyInput />
             <FileUpload />
             <DbqSelector />
             <AnalyzeButton />

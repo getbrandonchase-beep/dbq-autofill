@@ -2,7 +2,6 @@ import useStore from '../lib/store';
 import { analyzeRecords } from '../lib/analyzeRecords';
 
 export default function AnalyzeButton() {
-  const apiKey = useStore((s) => s.apiKey);
   const extractedDocuments = useStore((s) => s.extractedDocuments);
   const selectedDbqType = useStore((s) => s.selectedDbqType);
   const analysisStatus = useStore((s) => s.analysisStatus);
@@ -14,13 +13,11 @@ export default function AnalyzeButton() {
   const setGapAnalysis = useStore((s) => s.setGapAnalysis);
 
   const canAnalyze =
-    apiKey &&
     extractedDocuments.length > 0 &&
     selectedDbqType &&
     analysisStatus !== 'analyzing';
 
   const missingItems = [];
-  if (!apiKey) missingItems.push('API key');
   if (extractedDocuments.length === 0) missingItems.push('uploaded documents');
   if (!selectedDbqType) missingItems.push('DBQ type');
 
@@ -30,7 +27,6 @@ export default function AnalyzeButton() {
 
     try {
       const result = await analyzeRecords({
-        apiKey,
         documents: extractedDocuments,
         dbqType: selectedDbqType,
         onProgress: setAnalysisProgress,

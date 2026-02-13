@@ -3,7 +3,7 @@ import { getSchema } from '../schemas/index.js';
 /**
  * Send extracted document text to the backend for Claude analysis.
  */
-export async function analyzeRecords({ apiKey, documents, dbqType, onProgress }) {
+export async function analyzeRecords({ documents, dbqType, onProgress }) {
   const schema = getSchema(dbqType);
   if (!schema) throw new Error(`Unknown DBQ type: ${dbqType}`);
 
@@ -48,7 +48,6 @@ export async function analyzeRecords({ apiKey, documents, dbqType, onProgress })
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        apiKey,
         documentText: combinedText,
         schema,
         documentPages,

@@ -192,10 +192,13 @@ function repairTruncatedJson(text) {
 }
 
 app.post('/api/analyze', async (req, res) => {
-  const { apiKey, documentText, schema } = req.body;
+  const { documentText, schema } = req.body;
+
+  // Use server-side API key (from environment variable), fall back to request body for local dev
+  const apiKey = process.env.ANTHROPIC_API_KEY || req.body.apiKey;
 
   if (!apiKey) {
-    return res.status(400).json({ error: 'API key is required' });
+    return res.status(400).json({ error: 'API key is not configured. Please contact the site administrator.' });
   }
   if (!documentText || !schema) {
     return res.status(400).json({ error: 'Document text and schema are required' });
